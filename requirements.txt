@@ -1,0 +1,5 @@
+# This is how a dependent project would typically declare the dependency
+# GitHub scans these files to build the dependency graph
+
+example-dependency-issue>=0.1.0
+requests>=2.28.0
